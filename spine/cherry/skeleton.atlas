@@ -1,0 +1,64 @@
+parts/cherry-body.png
+size: 762,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 0, 0
+  size: 762, 753
+  orig: 762, 753
+  offset: 0, 0
+  index: -1
+
+parts/cherry-head.png
+size: 762,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+head
+  rotate: false
+  xy: 0, 0
+  size: 762, 753
+  orig: 762, 753
+  offset: 0, 0
+  index: -1
+
+parts/cherry-ear-l.png
+size: 762,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ear-l
+  rotate: false
+  xy: 0, 0
+  size: 762, 753
+  orig: 762, 753
+  offset: 0, 0
+  index: -1
+
+parts/cherry-ear-r.png
+size: 762,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ear-r
+  rotate: false
+  xy: 0, 0
+  size: 762, 753
+  orig: 762, 753
+  offset: 0, 0
+  index: -1
+
+parts/cherry-accessory.png
+size: 762,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+accessory
+  rotate: false
+  xy: 0, 0
+  size: 762, 753
+  orig: 762, 753
+  offset: 0, 0
+  index: -1
