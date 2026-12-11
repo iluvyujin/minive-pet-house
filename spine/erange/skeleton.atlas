@@ -1,0 +1,51 @@
+parts/erange-body.png
+size: 648,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 0, 0
+  size: 648, 753
+  orig: 648, 753
+  offset: 0, 0
+  index: -1
+
+parts/erange-head.png
+size: 648,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+head
+  rotate: false
+  xy: 0, 0
+  size: 648, 753
+  orig: 648, 753
+  offset: 0, 0
+  index: -1
+
+parts/erange-ear-l.png
+size: 648,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ear-l
+  rotate: false
+  xy: 0, 0
+  size: 648, 753
+  orig: 648, 753
+  offset: 0, 0
+  index: -1
+
+parts/erange-ear-r.png
+size: 648,753
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ear-r
+  rotate: false
+  xy: 0, 0
+  size: 648, 753
+  orig: 648, 753
+  offset: 0, 0
+  index: -1
