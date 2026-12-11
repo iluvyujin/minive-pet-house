@@ -1,0 +1,64 @@
+parts/dale-tail.png
+size: 561,777
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tail
+  rotate: false
+  xy: 0, 0
+  size: 561, 777
+  orig: 561, 777
+  offset: 0, 0
+  index: -1
+
+parts/dale-body.png
+size: 561,777
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 0, 0
+  size: 561, 777
+  orig: 561, 777
+  offset: 0, 0
+  index: -1
+
+parts/dale-head.png
+size: 561,777
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+head
+  rotate: false
+  xy: 0, 0
+  size: 561, 777
+  orig: 561, 777
+  offset: 0, 0
+  index: -1
+
+parts/dale-ear-l.png
+size: 561,777
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ear-l
+  rotate: false
+  xy: 0, 0
+  size: 561, 777
+  orig: 561, 777
+  offset: 0, 0
+  index: -1
+
+parts/dale-ear-r.png
+size: 561,777
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ear-r
+  rotate: false
+  xy: 0, 0
+  size: 561, 777
+  orig: 561, 777
+  offset: 0, 0
+  index: -1
