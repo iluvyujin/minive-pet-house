@@ -1,0 +1,78 @@
+{
+  "ganganji": {
+    "size": [
+      762,
+      777
+    ],
+    "parts": [
+      "body",
+      "head",
+      "ear-l",
+      "ear-r",
+      "accessory"
+    ]
+  },
+  "dale": {
+    "size": [
+      561,
+      777
+    ],
+    "parts": [
+      "tail",
+      "body",
+      "head",
+      "ear-l",
+      "ear-r"
+    ]
+  },
+  "naori": {
+    "size": [
+      648,
+      777
+    ],
+    "parts": [
+      "body",
+      "head",
+      "ear-l",
+      "ear-r",
+      "accessory"
+    ]
+  },
+  "cherry": {
+    "size": [
+      762,
+      753
+    ],
+    "parts": [
+      "body",
+      "head",
+      "ear-l",
+      "ear-r",
+      "accessory"
+    ]
+  },
+  "cheez": {
+    "size": [
+      561,
+      753
+    ],
+    "parts": [
+      "body",
+      "head",
+      "ear-l",
+      "ear-r"
+    ]
+  },
+  "erange": {
+    "size": [
+      648,
+      753
+    ],
+    "parts": [
+      "body",
+      "head",
+      "ear-l",
+      "ear-r"
+    ]
+  }
+}
